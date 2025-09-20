@@ -1,0 +1,15 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/src/">
+    <Project Path="src/OroNugetServer.Api/OroNugetServer.Api.csproj" />
+    <Project Path="src/OroNugetServer.AppHost/OroNugetServer.AppHost.csproj" />
+    <Project Path="src/OroNugetServer.Application/OroNugetServer.Application.csproj" />
+    <Project Path="src/OroNugetServer.Domain/OroNugetServer.Domain.csproj" />
+    <Project Path="src/OroNugetServer.Infraestructure/OroNugetServer.Infraestructure.csproj" />
+    <Project Path="src/OroNugetServer.Persistence/OroNugetServer.Persistence.csproj" />
+  </Folder>
+</Solution>

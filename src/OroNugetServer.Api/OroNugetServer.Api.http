@@ -1,0 +1,6 @@
+@OroNugetServer.Api_HostAddress = http://localhost:5155
+
+GET {{OroNugetServer.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
